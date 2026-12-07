@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "notas": "Desde esta versión la tele ya no se actualiza sola: cuando haya una nueva, aparece un botón «Nueva versión» arriba, junto a «PCs». Antes de instalar comprueba que el archivo sea el correcto.",
-  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.4.0/SetoFlix-0.4.0.apk",
-  "sha256": "a287a156454b607ff0cb1121093dfcd7d2018322d96af35debcaca0b4abfb664"
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "notas": "",
+  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.5.0/SetoFlix-0.5.0.apk",
+  "sha256": "30a30432121822ec355c35293d4d67c99a6bd1c6a0c5782442ca16c8e0e5be38"
 }
