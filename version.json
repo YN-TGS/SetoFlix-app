@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "notas": "",
-  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.5.0/SetoFlix-0.5.0.apk",
-  "sha256": "30a30432121822ec355c35293d4d67c99a6bd1c6a0c5782442ca16c8e0e5be38"
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "notas": "Reproductor estilo YouTube: en el celular, doble toque a los lados salta 10 s, tocar el centro pausa, mantener = 2x. En la tele, las flechas saltan y Atrás esconde los controles.",
+  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.6.0/SetoFlix-0.6.0.apk",
+  "sha256": "2210c4d1af8e20e292f1ef3f0e0d7106730b401166a001e67645d4a6b90c1002"
 }
