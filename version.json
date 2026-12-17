@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7.0",
-  "notas": "Descargar: busca una serie desde el celular o la tele y el PC la baja sola (en la red de la casa). Necesita el servidor 0.25.0.",
-  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.7.0/SetoFlix-0.7.0.apk",
-  "sha256": "60b74369d67de085fc8c6dcf6ddd2441ad4ccf9f2147a211fdd3d31d7158cc7c"
+  "versionCode": 9,
+  "versionName": "0.8.0",
+  "notas": "Pedir descargas desde fuera de casa, ver el espacio libre del PC, y avisos cuando termina una descarga: campanita, sigue solo con el capítulo siguiente y notificación en el celular.",
+  "apk": "https://github.com/YN-TGS/SetoFlix-app/releases/download/v0.8.0/SetoFlix-0.8.0.apk",
+  "sha256": "832ce4d7f71423e82103abb05d5990db9261070947551cd9a2cf21aa6af5b267"
 }
